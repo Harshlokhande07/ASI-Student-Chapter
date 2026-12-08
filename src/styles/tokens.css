@@ -1,0 +1,36 @@
+/*
+ * Theme Tokens — One-file rebranding configuration
+ * Update RGB values below to change the chapter's brand palette across the entire site.
+ */
+:root {
+  /* Primary Brand: Electric Cobalt */
+  --color-brand-primary: 37 99 235; /* #2563EB */
+  --color-brand-primary-hover: 29 78 216; /* #1D4ED8 */
+
+  /* Accent: Signal Amber */
+  --color-brand-accent: 217 119 6; /* #D97706 */
+  --color-brand-accent-hover: 180 83 9; /* #B45309 */
+
+  /* Surfaces */
+  --color-surface-light: 248 250 252; /* #F8FAFC */
+  --color-surface-card: 255 255 255; /* #FFFFFF */
+  --color-surface-muted: 241 245 249; /* #F1F5F9 */
+  --color-surface-dark: 11 17 32; /* #0B1120 */
+  --color-surface-dark-elevated: 17 24 39; /* #111827 */
+
+  /* Typography Ink */
+  --color-ink-primary: 15 23 42; /* #0F172A */
+  --color-ink-secondary: 51 65 85; /* #334155 */
+  --color-ink-muted: 100 116 139; /* #64748B */
+  --color-ink-inverse: 248 250 252; /* #F8FAFC */
+  --color-ink-inverse-muted: 148 163 184; /* #94A3B8 */
+
+  /* Borders */
+  --color-border-subtle: 226 232 240; /* #E2E8F0 */
+  --color-border-dark: 30 41 59; /* #1E293B */
+
+  /* Fonts */
+  --font-display: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+}

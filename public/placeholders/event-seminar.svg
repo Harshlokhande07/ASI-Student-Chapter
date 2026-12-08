@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" fill="none">
+  <rect width="800" height="450" fill="#0B1120"/>
+  <path d="M0 90H800M0 180H800M0 270H800M0 360H800" stroke="#1E293B" stroke-width="1"/>
+  <path d="M160 0V450M320 0V450M480 0V450M640 0V450" stroke="#1E293B" stroke-width="1"/>
+  <circle cx="400" cy="205" r="95" fill="#111827" stroke="#2563EB" stroke-width="2"/>
+  <circle cx="400" cy="205" r="55" stroke="#F59E0B" stroke-width="1.5" stroke-dasharray="6 6"/>
+  <circle cx="400" cy="205" r="14" fill="#2563EB"/>
+  <path d="M305 205H230M495 205H570M400 110V55M400 300V355" stroke="#3B82F6" stroke-width="2" stroke-linecap="round"/>
+  <text x="400" y="395" text-anchor="middle" fill="#94A3B8" font-family="monospace" font-size="14" letter-spacing="2">[PLACEHOLDER VISUAL // TECHNICAL SEMINAR &amp; INDUSTRY TALK]</text>
+</svg>

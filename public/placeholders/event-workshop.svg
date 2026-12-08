@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" fill="none">
+  <rect width="800" height="450" fill="#0B1120"/>
+  <path d="M0 75H800M0 150H800M0 225H800M0 300H800M0 375H800" stroke="#1E293B" stroke-width="1"/>
+  <path d="M100 0V450M200 0V450M300 0V450M400 0V450M500 0V450M600 0V450M700 0V450" stroke="#1E293B" stroke-width="1"/>
+  <rect x="260" y="115" width="280" height="220" rx="12" fill="#111827" stroke="#2563EB" stroke-width="2"/>
+  <rect x="310" y="165" width="180" height="120" rx="6" fill="#0B1120" stroke="#3B82F6" stroke-width="1.5"/>
+  <path d="M230 165H260M230 225H260M230 285H260M540 165H570M540 225H570M540 285H570" stroke="#F59E0B" stroke-width="3" stroke-linecap="round"/>
+  <path d="M335 225H370L385 195L405 255L425 210L440 225H465" stroke="#3B82F6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="400" y="395" text-anchor="middle" fill="#94A3B8" font-family="monospace" font-size="14" letter-spacing="2">[PLACEHOLDER VISUAL // EMBEDDED &amp; HARDWARE WORKSHOP]</text>
+</svg>

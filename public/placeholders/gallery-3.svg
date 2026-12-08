@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#111827"/>
+  <path d="M0 100H600M0 200H600M0 300H600M0 400H600M0 500H600" stroke="#1E293B" stroke-width="1"/>
+  <path d="M100 0V600M200 0V600M300 0V600M400 0V600M500 0V600" stroke="#1E293B" stroke-width="1"/>
+  <rect x="150" y="130" width="300" height="280" rx="16" fill="#0B1120" stroke="#3B82F6" stroke-width="2"/>
+  <path d="M210 270H265M335 270H390M300 180V235M300 305V360" stroke="#F59E0B" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="300" cy="270" r="28" stroke="#3B82F6" stroke-width="2.5"/>
+  <text x="300" y="490" text-anchor="middle" fill="#94A3B8" font-family="monospace" font-size="13" letter-spacing="2">[PLACEHOLDER PHOTO // SQUARE 1:1]</text>
+</svg>
